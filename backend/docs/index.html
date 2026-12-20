@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phishing & Scam Link Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>🛡️ Phishing & Scam Link Detector</h1>
+    <p class="sub">Paste a link to check it in real time.</p>
+    <form id="form">
+      <input id="url" type="text" placeholder="https://example.com/login" required />
+      <button id="btn">Scan</button>
+    </form>
+    <div id="result" hidden>
+      <div id="verdict"></div>
+      <div class="bar"><div id="fill"></div></div>
+      <ul id="reasons"></ul>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
