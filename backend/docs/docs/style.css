@@ -1,0 +1,10 @@
+body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;display:grid;place-items:center;min-height:100vh}
+main{width:min(600px,92vw);background:#1e293b;padding:28px;border-radius:16px}
+.sub{color:#94a3b8}
+form{display:flex;gap:8px}
+input{flex:1;padding:12px;border-radius:8px;border:1px solid #475569;background:#0f172a;color:#fff}
+button{padding:12px 20px;border:0;border-radius:8px;background:#3b82f6;color:#fff;font-weight:600;cursor:pointer}
+#verdict{font-size:1.4rem;font-weight:700;margin-top:20px}
+.bar{height:10px;background:#334155;border-radius:6px;margin:10px 0;overflow:hidden}
+#fill{height:100%;width:0;transition:width .5s}
+.safe{color:#22c55e}.warn{color:#f59e0b}.bad{color:#ef4444}
